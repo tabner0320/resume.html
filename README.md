@@ -1,15 +1,6 @@
-# Resume Website
+Updated  personal information in resume.html or index.html.
 
-This project is a simple, responsive personal resume website created with HTML and CSS. It showcases the "About Me" section, skills, and projects, along with a separate `resume.html` page for a professional resume layout.
+Add more skills or projects as needed.
 
-## Table of Contents
-
-- [Project Structure](#project-structure)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Setup](#setup)
-- [Usage](#usage)
-- [License](#license)
-
-## Project Structure
+Customize styles in css/index.css for your own look and feel.
 
